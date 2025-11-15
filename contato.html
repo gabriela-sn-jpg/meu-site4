@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contato.css">
+    <title>CONTATO</title>
+</head>
+<body class="light-theme">
+    <section id="topo">
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="contato.html">CONTATO</a>
+        <a href="quemsomos.html">QUEM SOMOS</a>
+        <a href="norte.html" >NORTE</a>
+        <a href="nordeste.html">NORDESTE</a>
+        <a href="centrooeste.html">CENTRO-OESTE</a>
+        <a href="sudeste.html">SUDESTE</a>
+        <a href="sul.html">SUL</a>
+        <a href="turismogastronomico.html">TURISMO GASTRONÔMICO</a>
+        <a href="pacotesviagens.html">PACOTES VIAGENS</a>
+        <a href="mapa_site.html">MAPA SITE</a>
+    </nav>
+    </section><br>
+    <button class="btn">Dark</button>
+    <div class="mensagem">
+    <h1><span title="Entre em contato conosco!"><strong>CONTATO</strong></span></h1>
+    </div><br>
+    <div class="container">
+            <form id="Formulario">
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" required><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" required><br><br>
+                <label for="cidade">Cidade:</label><br>
+                <input type="text" id="cidade" required><br><br>
+                <label for="assunto">Assunto:</label><br>
+                <select>
+                    <option value="dúvida">Dúvida</option>
+                    <option value="reclamação">Reclamação</option>
+                    <option value="sugestões">Sugestões</option>
+                </select><br><br>
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea></textarea><br><br>
+                <legend>Gostaria de receber atualizações de nosso site?</legend>
+                <input type="checkbox" id="sim">
+                <label for="sim">Sim</label>
+                <input type="checkbox" id="não">
+                <label for="não">Não</label><br><br>
+                <input type="submit" name="enviar" value="Enviar"/>
+            </form>
+            <p id="mensagem" style="display:none; text-align:center; font-weight:bold;"></p>
+            <script>
+                const formulario = document.getElementById("Formulario");
+                const mensagem = document.getElementById("mensagem");
+
+                formulario.addEventListener("Enviar", function(evento) {
+                    evento.preventDefault(); // evita o recarregamento da página
+                    mensagem.textContent = "As respostas foram salvas e enviadas!";
+                    mensagem.style.display = "block";
+                    formulario.reset();
+
+                    mensagem.style.color = "#155724";
+
+                    setTimeout(() => {
+                    mensagem.style.display = "none";
+                    }, 4000);
+                });
+            </script>
+    </div><br>        
+    <div class="informacoes">
+            <ul>
+                <li><strong>Email:</strong> contato@atracoesbrasil.com<br></li>
+                <li><strong>Horário de atendimento:</strong>  Segunda a Sexta das 9h às 18h.</li>
+                <li><strong>Endereço:</strong>  Av. 88 A, 11 - Curitiba</li>
+                <li>(41) 3572-5051</li>
+            </ul>
+    </div>
+    <script src="JavaScript.js"></script>
+    <noscript></noscript>
+    <a href="#topo" class="seta">↑</a><br><br>
+    <div class="footer-pai">
+        <div class="footer-1">Atrações Brasil - Todos os direitos reservados - 2025</div>
+        <div class="footer-2">POLÍTICA DE PROTEÇÃO DE DADOS - <a href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca/ppsi/modelo_ppdp.pdf">&nbsp;Clique aqui</a></div>
+        <div class="footer-3">Siga-nos:<br>📷Instagram: @atracoesbrasil<br>🎵Tiktok: Atracoes_Brasil</div>
+    </div>
+</body>
+</html>
